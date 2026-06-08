@@ -1,0 +1,5 @@
+# Backend dependencies
+# Phase 0 — foundations only. RAG deps (openai, supabase, pypdf, ...) added later.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic-settings==2.7.1

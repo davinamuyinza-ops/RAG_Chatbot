@@ -1,0 +1,2 @@
+-- Similarity-search RPC: match_documents(query_embedding, match_count, ...)
+-- (placeholder — implemented in Phase 2)
